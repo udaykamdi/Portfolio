@@ -1,7 +1,7 @@
 export const personalInfo = {
   name: "Uday Kamdi",
   tagline: "Frontend Developer",
-  about: `I'm a Frontend Developer specializing in creating responsive and interactive user interfaces. I build scalable solutions that bridge the gap between design and development — from modern React applications to performant Vue.js projects. I'm driven by the challenge of making complex technology feel effortless.`,
+  about: `I'm a Software Engineer with experience in Full Stack Development, .NET Application Development, and AI-based solutions. I work across the development lifecycle, from understanding business requirements and designing databases to building applications and maintaining existing systems.`,
   email: "udaykamdid@gmail.com",
   linkedin: "https://linkedin.com/in/uday-kamdi-345052395",
   github: "https://github.com/udaykamdi",

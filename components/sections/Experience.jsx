@@ -30,12 +30,12 @@ export default function Experience() {
   const experiences = [
     {
       id: 1,
-      title: "Software Engineer - Application Support & Development",
+      title: "Software Engineer - Application Development",
       company: "Cosmic Infotech",
       period: "June 2026 - Present",
       location: "Pune, Maharashtra, India",
-      description: "Develop and maintain web applications using .NET, SQL Server/MySQL, and related technologies. Troubleshoot application issues, provide L1/L2 support, and optimize system performance. Collaborate with clients and internal teams to deliver technical solutions and documentation.",
-      tags: [".NET", "SQL", "Web Technologies", "Application Support", "Database Management"],
+      description: "Develop and maintain web applications using .NET, SQL Server/MySQL, and related technologies. Troubleshoot application issues, and optimize system performance. Collaborate with clients and internal teams to deliver technical solutions and documentation.",
+      tags: [".NET", "SQL", "Web Technologies", "Application Development", "Database Management"],
       featured: true,
     },
     {

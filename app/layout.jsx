@@ -1,4 +1,4 @@
-import "./globals.css";
+import "./globals_new.css";
 
 export const metadata = {
   title: "Uday Kamdi — Software Engineer",
@@ -17,7 +17,7 @@ export default function RootLayout({ children }) {
           rel="stylesheet"
         />
       </head>
-      <body className="bg-[var(--bg)] text-white dark:text-white light:text-gray-900 font-body antialiased">{children}</body>
+      <body className="bg-[var(--bg)] text-white font-body antialiased dark">{children}</body>
     </html>
   );
 }
